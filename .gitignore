@@ -1,0 +1,17 @@
+# Local secrets and runtime data
+.env
+.env.*
+!.env.example
+*.key
+vault.db*
+audit_anchor.txt
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
